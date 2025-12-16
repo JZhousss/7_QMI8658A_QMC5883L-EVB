@@ -1,0 +1,30 @@
+.\objects\qmi8658.o: ..\User\QMI8658\qmi8658.c
+.\objects\qmi8658.o: ..\User\QMI8658\qmi8658.h
+.\objects\qmi8658.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\qmi8658.o: ..\Driver\driver_i2c.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\qmi8658.o: ..\Core\stm32f1xx_hal_conf.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f1xx.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f103xb.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Include\core_cm3.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Include\cmsis_version.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Include\cmsis_compiler.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Include\cmsis_armcc.h
+.\objects\qmi8658.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\system_stm32f1xx.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\qmi8658.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc_ex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio_ex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma_ex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_cortex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash_ex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_i2c.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h
+.\objects\qmi8658.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_usart.h

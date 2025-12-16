@@ -1,0 +1,33 @@
+.\objects\driver_i2c.o: ..\Driver\driver_i2c.c
+.\objects\driver_i2c.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\driver_i2c.o: ..\Main\main.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\driver_i2c.o: ..\Core\stm32f1xx_hal_conf.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f1xx.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f103xb.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Include\core_cm3.h
+.\objects\driver_i2c.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Include\cmsis_version.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Include\cmsis_compiler.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Include\cmsis_armcc.h
+.\objects\driver_i2c.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\system_stm32f1xx.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\driver_i2c.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc_ex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio_ex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma_ex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_cortex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash_ex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_i2c.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h
+.\objects\driver_i2c.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_usart.h
+.\objects\driver_i2c.o: ..\Core\stm32f1xx_clk.h
+.\objects\driver_i2c.o: ..\Driver\driver_i2c.h
+.\objects\driver_i2c.o: ..\Driver\driver_usart.h

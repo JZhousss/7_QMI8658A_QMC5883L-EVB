@@ -1,0 +1,30 @@
+.\objects\kserial.o: ..\Driver\kSerial.c
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\kserial.o: ..\Core\stm32f1xx_hal_conf.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_def.h
+.\objects\kserial.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f1xx.h
+.\objects\kserial.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\stm32f103xb.h
+.\objects\kserial.o: ..\SDK\CMSIS\Include\core_cm3.h
+.\objects\kserial.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\kserial.o: ..\SDK\CMSIS\Include\cmsis_version.h
+.\objects\kserial.o: ..\SDK\CMSIS\Include\cmsis_compiler.h
+.\objects\kserial.o: ..\SDK\CMSIS\Include\cmsis_armcc.h
+.\objects\kserial.o: ..\SDK\CMSIS\Device\ST\STM32F1xx\Include\system_stm32f1xx.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal.h
+.\objects\kserial.o: D:\Program Files\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_rcc_ex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_gpio_ex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_dma_ex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_cortex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_flash_ex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_i2c.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_tim_ex.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_uart.h
+.\objects\kserial.o: ..\SDK\STM32F1xx_HAL_Driver\Inc\stm32f1xx_hal_usart.h
+.\objects\kserial.o: ..\Driver\kSerial.h
+.\objects\kserial.o: ..\Driver\driver_usart.h

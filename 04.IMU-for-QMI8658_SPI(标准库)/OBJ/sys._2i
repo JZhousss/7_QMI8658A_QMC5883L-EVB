@@ -1,0 +1,6 @@
+-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I ..\SYSTEM\delay -I ..\SYSTEM\sys -I ..\SYSTEM\usart -I ..\STM32F10x_FWLib\inc -I ..\USER -I ..\CORE -I ..\HARDWARE\LED -I ..\HARDWARE\TIMER -I ..\APP -I ..\OS
+-I.\RTE\_TIMER
+-IC:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include
+-IC:\Keil_v5\ARM\CMSIS\Include
+-D__UVISION_VERSION="524" -DSTM32F10X_HD -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER
+-o ..\obj\sys.o --omf_browse ..\obj\sys.crf --depend ..\obj\sys.d --feedback "..\OBJ\TIMER.fed" "..\SYSTEM\sys\sys.c"
